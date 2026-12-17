@@ -1,0 +1,6 @@
+{
+  "name": "Kulgaon Youth Unity Council",
+  "description": "Official civic and community platform for Kulgaon Youth Unity Council — coordinating youth leadership, education support, voluntary blood drives, and neighborhood welfare.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
